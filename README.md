@@ -1,4 +1,4 @@
-# Gym and Fitness Membership Analysis
+# Gym Fitness Membership Analysis
 
 This project performs data visualization in Python on a gym membership dataset. The Excel file (sheet `Data`) holds 2,000 member records across nine columns: Member_ID, Joining_Month, Workout_Goal, Gender, Membership_Type, Trainer_Level, Visits_Per_Month, Membership_Fee and Weight_kg. Each row is one member: their goal, plan type, trainer level, monthly visits, fee paid and body weight.
 
